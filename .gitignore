@@ -1,0 +1,41 @@
+# Editor temp / swap files
+*~
+.#*
+.*.sw?
+.sw?
+
+# Patch/merge leftovers
+*.orig
+*.rej
+
+# macOS
+.DS_Store
+
+# Build output
+/build*
+/cmake-build*
+/compile_commands.json
+CMakeUserPresets.json
+
+# Editors / IDEs
+.vscode
+.idea
+.vs
+.zed
+.cursor
+.cursorignore
+.cursorindexingignore
+
+# clangd
+.clangd
+.cache
+
+# Coding assistants
+.agents/
+.claude/
+CLAUDE.md
+instructions.md
+.gemini/
+GEMINI.md
+.codex/
+AGENTS.md

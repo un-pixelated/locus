@@ -1,0 +1,15 @@
+BasedOnStyle: LLVM
+
+# Group includes: standard library, then external libraries, then project
+# headers, with a blank line between groups. Each group is sorted.
+SortIncludes:
+  Enabled: true
+  IgnoreCase: true
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^<[a-z_]+>$' # <string>, <cstddef>
+    Priority: 1
+  - Regex: '^<.*>$' # <fmt/core.h>, <gtest/gtest.h>
+    Priority: 2
+  - Regex: '^".*"$' # "core/lexer.h"
+    Priority: 3

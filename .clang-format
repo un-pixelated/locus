@@ -7,9 +7,11 @@ SortIncludes:
   IgnoreCase: true
 IncludeBlocks: Regroup
 IncludeCategories:
-  - Regex: '^<[a-z_]+>$' # <string>, <cstddef>
+  - Regex: '^<[a-z_]+>$'  # <string>, <cstddef>
     Priority: 1
-  - Regex: '^<.*>$' # <fmt/core.h>, <gtest/gtest.h>
+  - Regex: '^<.*>$'       # <fmt/core.h>, <gtest/gtest.h>
     Priority: 2
-  - Regex: '^".*"$' # "core/lexer.h"
+  - Regex: '^".*"$'       # "core/lexer.h"
     Priority: 3
+
+LineEnding: LF

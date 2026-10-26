@@ -26,6 +26,7 @@ enum class TokenKind {
   LeftParen,  // (
   RightParen, // )
   Terminator, // ;
+  Comment,    // //
 
   // Functions
   Sin,
